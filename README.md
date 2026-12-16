@@ -1,6 +1,6 @@
 <div align="center">
 
-# [Harold Achiando]
+# Harold Achiando
 
 ### Smart Contract Security Auditor
 
@@ -60,3 +60,66 @@ Three living documents — my specialist thesis for each domain:
 ---
 
 ## 🛠️ How I work
+
+┌───────────────┐
+│ RECON │ read the README, list instructions + accounts
+└───────┬───────┘
+▼
+┌───────────────┐
+│ MODEL │ one sentence per handler: what it does, what it assumes
+└───────┬───────┘
+▼
+┌───────────────┐
+│ CHECK │ run the 10-question checklist against each handler
+└───────┬───────┘
+▼
+┌───────────────┐
+│ EXPLOIT │ write a PoC for every High and Critical
+└───────┬───────┘
+▼
+┌───────────────┐
+│ REPORT │ root cause, impact, repro, fix, severity
+└───────────────┘
+
+
+Every finding in this repo follows the same standard: **root cause, impact, reproducible test, suggested fix.** A finding without a PoC is an opinion. A finding with a PoC is proof.
+
+---
+
+## 📬 Contact
+
+- **Email:** you@example.com
+- **X / Twitter:** [@yourhandle](https://x.com/colonelxy)
+- **Website:** [yourname.xyz]([https://yourname.xyz](https://harold-portfolio.netlify.app) *(the 30-second layer in front of this repo)*
+
+**Available for:** Solana program audits · Agent-driven protocol reviews · RWA / Token-2022 token reviews.
+
+---
+
+<div align="center">
+
+*This repository is a living index. Every folder is a promise that the next finding will be here too.*
+
+</div>
+
+MIT License
+
+Copyright (c) 2026 [Harold]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
