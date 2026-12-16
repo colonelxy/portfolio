@@ -89,7 +89,7 @@ Every finding in this repo follows the same standard: **root cause, impact, repr
 
 - **Email:** harold2@proton.me
 - **X / Twitter:** [@colonelxy](https://x.com/colonelxy)
-- **Website:** [Harold Achiando]([Harold Achiando](https://colonelxy.github.io/website/) *(the 30-second layer in front of this repo)*
+- **Website:** [Harold Achiando](https://colonelxy.github.io/website/) *(the 30-second layer in front of this repo)*
 
 **Available for:** Solana program audits · Agent-driven protocol reviews · RWA / Token-2022 token reviews.
 
