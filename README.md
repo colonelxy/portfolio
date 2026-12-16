@@ -33,7 +33,6 @@
 | 4 | Arena — `lend` (2027-05) | ![Medium](https://img.shields.io/badge/Medium-yellow) | Rounding direction favors withdrawer — dust accumulation exploitable at scale | [PoC →](competitive-audits/2027-05-arena-lend/) |
 | 5 | Research — PDA seeds | ![Info](https://img.shields.io/badge/Research-blue) | Seeds-as-authority: when `find_program_address` is called with attacker data | [Note →](research/) |
 
-> 📌 **Replace the rows above as you produce real findings.** Keep this table to 5–7 entries — the ones you'd want a reviewer to read first.
 
 ---
 
@@ -88,9 +87,9 @@ Every finding in this repo follows the same standard: **root cause, impact, repr
 
 ## 📬 Contact
 
-- **Email:** you@example.com
-- **X / Twitter:** [@yourhandle](https://x.com/colonelxy)
-- **Website:** [yourname.xyz]([https://yourname.xyz](https://harold-portfolio.netlify.app) *(the 30-second layer in front of this repo)*
+- **Email:** harold2@proton.me
+- **X / Twitter:** [@colonelxy](https://x.com/colonelxy)
+- **Website:** [Harold Achiando]([Harold Achiando](https://colonelxy.github.io/website/) *(the 30-second layer in front of this repo)*
 
 **Available for:** Solana program audits · Agent-driven protocol reviews · RWA / Token-2022 token reviews.
 
